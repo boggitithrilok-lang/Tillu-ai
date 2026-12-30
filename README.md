@@ -1,57 +1,57 @@
-Thrilok AI is a modern AI-powered conversational assistant designed to answer questions, help with coding, explain difficult topics, generate ideas, and assist with everyday tasks.
+# Thrilok AI 🚀
 
-✨ Features
+**Your Personal Intelligent AI Assistant**
 
-💬 Intelligent AI conversations
+Thrilok AI is an AI-powered chatbot designed to answer questions, assist with coding, explain educational topics, generate ideas, and help users with everyday tasks.
 
-🧠 Context-aware responses
+## Features
 
-💻 Programming and coding assistance
+- Intelligent AI Chat
+- Natural Language Conversations
+- Coding Assistant
+- Homework and Study Help
+- Chat History
+- Copy AI Responses
+- Modern Dark UI
+- Mobile Responsive Design
 
-📚 Study and homework assistance
+## Technologies Used
 
-🎨 Modern ChatGPT-style interface
+- HTML
+- CSS
+- JavaScript
+- Node.js
+- OpenAI API
+- Vercel
 
-📱 Responsive design
+## Installation
 
-🗂️ Conversation history
+1. Clone this repository.
+2. Install dependencies using `npm install`.
+3. Add your API key to the environment variables.
+4. Start the development server using `npx vercel dev`.
+5. Deploy your application using Vercel.
 
-📋 Copy AI responses
+## Environment Variables
 
-🛠️ Technologies
+`OPENAI_API_KEY` = Your private API key.
 
-HTML
+Never share your API key publicly.
 
-CSS
+## Project Information
 
-JavaScript
+- Project Name: Thrilok AI
+- Version: 1.0.0
+- Developer: Thrilok AI Project
+- Status: Under Development
 
-Node.js
+## Deployment
 
-OpenAI API
+This project is designed to be deployed on Vercel.
 
-Vercel
+---
 
-⚙️ Setup
-
-Clone this repository.
-
-Install dependencies using npm install.
-
-Configure your OPENAI_API_KEY environment variable.
-
-Run locally using npx vercel dev.
-
-Deploy using Vercel.
-
-🔐 Security
-
-Never expose your API key in frontend code or commit it to GitHub.
-
-🌐 Deployment
-
-Deploy Thrilok AI using Vercel and configure the required environment variables.
-
+**Thrilok AI — Think Smarter. Create More.**
 👨‍💻 Project
 
 Name: Thrilok AI
